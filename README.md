@@ -13,6 +13,10 @@ Browser and serves a local web interface for station, volume, and Wi-Fi control.
 - Configure Wi-Fi through a setup hotspot if saved or fallback credentials fail.
 - Use the GPIO13 button: short press for play/pause, double press for next station.
 
+## UI concept
+
+![Radio display and browser controller mockup](docs/radio-ui-mockup.svg)
+
 ## Hardware
 
 The TFT setup is project-owned in
